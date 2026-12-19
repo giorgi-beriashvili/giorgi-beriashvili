@@ -53,6 +53,6 @@ Besides learning, I take on small freelance tasks such as Telegram bots or simpl
  
 - Telegram: [@Dexwell_It](https://t.me/Dexwell_It)
 - Email: georgiywebdev@gmail.com
-- LinkedIn: [georgiy-beriashvili](https://www.linkedin.com/in/georgiy-beriashvili)
+- LinkedIn: [georgiy-beriashvili](https://www.linkedin.com/in/beriashvili-giorgi/)
 - Channel: [Dexwell Journey](https://t.me/DexwellJourney)
  
