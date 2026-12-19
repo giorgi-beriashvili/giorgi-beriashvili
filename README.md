@@ -30,7 +30,6 @@ I started coding from zero at 17 and share the whole journey, mistakes included,
 
 - Building autoservice-platform
 - Learning React for the frontend of my own project
-- Next up: Django REST Framework and PostgreSQL
 - Exploring cybersecurity fundamentals
 
 ## 📫 Contact
